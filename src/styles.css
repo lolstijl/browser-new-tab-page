@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpaperaccess.com%2Ffull%2F262963.jpg&f=1&nofb=1&ipt=175c8d63342039ae274a71e5d1d0c0d26dda8cdca3535c94042f2e772a55b3ae&ipo=images);
+    background-size: cover;
+
+    margin: 0;
+    height: 100vh;
+    border: 0px solid green;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

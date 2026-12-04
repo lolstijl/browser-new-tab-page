@@ -1,0 +1,10 @@
+<div class="search-bar">
+    <div id="search-icon"></div>
+    <input
+        #searchInput
+        [(ngModel)]="input"
+        type="text"
+        name="search"
+        (keyup.enter)="redirect(searchInput.value)"
+        >
+</div>
