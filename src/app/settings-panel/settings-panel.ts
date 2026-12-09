@@ -4,7 +4,7 @@ import { BouncePressDirective } from '../shared/directives/bounce-press.directiv
 
 @Component({
   selector: 'app-settings-panel',
-  imports: [Tilt3DDirective, BouncePressDirective],
+  imports: [Tilt3DDirective],
   templateUrl: './settings-panel.html',
   styleUrl: './settings-panel.css',
 })

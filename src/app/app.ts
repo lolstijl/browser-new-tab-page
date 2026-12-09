@@ -6,7 +6,7 @@ import { SettingsPanel } from './settings-panel/settings-panel';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, SearchBar, SettingsPanel],
+  imports: [RouterOutlet, SearchBar],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
