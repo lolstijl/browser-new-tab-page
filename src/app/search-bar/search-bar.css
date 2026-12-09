@@ -1,15 +1,10 @@
 .search-bar {
-    border: 0px red solid;
     border-radius: 100px;
-    backdrop-filter: blur(10px);
-    background-color: rgba(255, 255, 255, 0.2);
 
     height: fit-content;
     width: 32rem;
     display: grid;
     grid-template-columns: 64px 1fr;
-
-    transition: all 0.3s ease;
 
     input {
         width: 100%;
@@ -17,7 +12,7 @@
         background-color: transparent;
         border: none;
         outline: none;
-        font-size: 24px;
+        font-size: 20px;
     }
 
     #search-icon {
@@ -29,8 +24,4 @@
         height: 64px;
         aspect-ratio: 1/1;
     }
-}
-
-.search-bar:hover {
-    scale: 1.1;
 }
